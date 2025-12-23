@@ -1,0 +1,161 @@
+.application-approvals {
+  max-width: 1200px;
+}
+
+.page-header {
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  font-size: 16px;
+  color: #6b7280;
+}
+
+.applications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.application-card {
+  background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+  border-radius: 16px;
+  padding: 30px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.student-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.student-header h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.student-id {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.status-badge {
+  padding: 6px 14px;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.card-content {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.label {
+  font-size: 14px;
+  color: #6b7280;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon {
+  font-size: 16px;
+  color: #8b5cf6;
+}
+
+.value {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.card-actions {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.view-details-button,
+.approve-button,
+.reject-button {
+  flex: 1;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.2s ease;
+  min-width: 120px;
+}
+
+.view-details-button {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.view-details-button:hover {
+  background-color: #bae6fd;
+  color: #075985;
+  transform: translateY(-2px);
+}
+
+.approve-button {
+  background-color: #10b981;
+  color: white;
+}
+
+.approve-button:hover {
+  transform: translateY(-2px);
+  background-color: #059669;
+}
+
+.reject-button {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.reject-button:hover {
+  transform: translateY(-2px);
+  background-color: #bae6fd;
+}
+
+.button-icon {
+  font-size: 18px;
+}
+

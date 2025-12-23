@@ -1,0 +1,110 @@
+.file-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.file-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.file-card-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.file-icon {
+  font-size: 32px;
+  color: #6b7280;
+  flex-shrink: 0;
+}
+
+.file-icon.pdf {
+  color: #ef4444;
+}
+
+.file-icon.image {
+  color: #10b981;
+}
+
+.file-card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.file-card-info h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 4px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-card-info p {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0 0 4px 0;
+}
+
+.upload-date {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.file-card-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.action-button {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: all 0.2s ease;
+}
+
+.action-button.preview {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.action-button.preview:hover {
+  background-color: #bae6fd;
+}
+
+.action-button.download {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.action-button.download:hover {
+  background-color: #a7f3d0;
+}
+
+.action-button.delete {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.action-button.delete:hover {
+  background-color: #fecaca;
+}
+
+
